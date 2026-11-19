@@ -1,0 +1,80 @@
+import { Level } from '../../types';
+
+export const PromoteInternalStaff = {
+    name: 'Internal staff member',
+    description: '',
+    mode: 'flashcards',
+    sentences: [
+      {
+        english: "I believe that choosing someone for a position should be based primarily on their skills and suitability for the role,",
+        translation: "based primarily on",
+        vietnamese: "dựa chủ yếu vào",
+      },
+      {
+        english: "rather than whether they are an internal employee or an external candidate.",
+        translation: "rather than",
+        vietnamese: "thay vì",
+      },
+      {
+        english: "Personally, I don’t think being an existing employee should be a major factor in how we decide",
+        translation: "major factor",
+        vietnamese: "yếu tố quan trọng",
+      },
+      {
+        english: "The reason is that different positions require different skill sets.",
+        translation: "skill sets",
+        vietnamese: "các bộ kỹ năng khác nhau",
+      },
+      {
+        english: "For example, the skills needed to be a manager are quite different from those required to be a principal developer",
+        translation: "skills needed",
+        vietnamese: "kỹ năng cần thiết",
+      },
+      {
+        english: "If a company promotes a principal developer to a managerial role simply because of their technical expertise, it could be a mistake.",
+        translation: "a mistake",
+        vietnamese: "một sai lầm",
+      },
+      {
+        english: "managers spend far less time dealing with technical problems and much more time working with people",
+        translation: "spend far less time",
+        vietnamese: "dành ít thời gian hơn",
+      },
+      {
+        english: "Managers need to handle people-related issues, resolve conflicts within the team, motivate employees, and align the team with the company’s goals and vision",
+        translation: "need to handle",
+        vietnamese: "cần xử lý",
+      },
+      {
+        english: "That’s why I don’t think it matters much whether a candidate comes from inside or outside the company.",
+        translation: "comes from",
+        vietnamese: "đến từ",
+      },
+      {
+        english: "At the end of the day, the key question is whether they are the right fit for the job.",
+        translation: "whether they are",
+        vietnamese: "họ có phải là",
+      },
+      {
+        english: "That said, internal candidates do have certain advantages.",
+        translation: "do have",
+        vietnamese: "có một số",
+      },
+      {
+        english: "Since they have already worked for the company, they often have a better understanding of the business, the processes, and the company culture. This can help them adapt more quickly to a new role.",
+        translation: "adapt more quickly",
+        vietnamese: "thích nghi nhanh hơn",
+      },
+      {
+        english: "In a nutshell, I think being an internal employee is certainly a factor worth considering,",
+        translation: "worth considering",
+        vietnamese: "yếu tố đáng cân nhắc",
+      },
+      {
+        english: "but it should not be the main reason for making a hiring or promotion decision.",
+        translation: "for making",
+        vietnamese: "để đưa ra quyết định",
+      },
+    ]
+} satisfies Level;
+  
