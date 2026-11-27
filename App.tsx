@@ -16,7 +16,7 @@ import {
   normalizeLevelCounterKey,
 } from './utils/levelSelectionCounterDb';
 
-import { SPEAKING_LEVELS } from './data/speaking';
+import { SPEAKING_LEVELS } from './data/speaking/index';
 
 const ALL_LEVELS = [...LEVELS, ...SPEAKING_LEVELS];
 
