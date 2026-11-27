@@ -1,0 +1,112 @@
+[
+  {
+    "id": "work-life-balance-01",
+    "question": "Companies responsible for work-life balance",
+    "answer": "In my opinion, companies should always take responsibility for fostering a healthy work-life balance. After all, they set the policies, and as employees, we have no choice but to follow them—whether we agree or not. For instance, if a company requires everyone to work full-time in the office, can you really refuse? Of course not. Even if it disrupts your work-life balance, you still have to comply with company rules. Another key point is that research shows employees with better work-life balance tend to be more productive. So, companies should prioritize this for their own benefit. Without my job, I’m sure my life would already be balanced—it’s the demands of work that throw it off."
+  },
+  {
+    "id": "promote-internal-staff-01",
+    "question": "Internal staff member",
+    "answer": "I believe that choosing someone for a position should be based primarily on their skills and suitability for the role, rather than whether they are an internal employee or an external candidate. Personally, I don’t think being an existing employee should be a major factor in how we decide The reason is that different positions require different skill sets. For example, the skills needed to be a manager are quite different from those required to be a principal developer If a company promotes a principal developer to a managerial role simply because of their technical expertise, it could be a mistake. managers spend far less time dealing with technical problems and much more time working with people Managers need to handle people-related issues, resolve conflicts within the team, motivate employees, and align the team with the company’s goals and vision That’s why I don’t think it matters much whether a candidate comes from inside or outside the company. At the end of the day, the key question is whether they are the right fit for the job. That said, internal candidates do have certain advantages. Since they have already worked for the company, they often have a better understanding of the business, the processes, and the company culture. This can help them adapt more quickly to a new role. In a nutshell, I think being an internal employee is certainly a factor worth considering, but it should not be the main reason for making a hiring or promotion decision."
+  },
+  {
+    "id": "ai-problem-01",
+    "question": "AI increase productivity",
+    "answer": "I’ve been using AI for quite a while now, and I can definitely see how much it can improve productivity. But at the same time, I think there’s a downside if we rely on it too much. Personally, I mainly use AI to take care of tedious tasks that would normally take me hours to do myself, like writing unit tests or creating test cases for different edge cases. The reason is that AI is really good at handling repetitive work like that So instead of spending hours doing it manually, I can get it done much faster and focus on more important thing For example, if I’m working on a feature and need to write a lot of test cases, I can ask AI to generate an initial set of tests Then I review them and make sure they actually make sense. That said, I’ve also seen teams rely too heavily on AI for almost everything Sometimes, they get to a point where nobody on the team really understands why the system behaves the way it does anymore. And when something breaks, debugging can take days because the team doesn’t fully understand the logic behind the implementation. So overall, I think AI is an incredibly powerful tool, and we should absolutely use it. But we also need to use it responsibly and make sure we still understand the systems we’re building."
+  },
+  {
+    "id": "difficult-feedback-01",
+    "question": "Difficult Feedback",
+    "answer": "One piece of feedback I got from my manager a few months ago was that I could be a bit too aggressive during discussions with my coworkers. I think the main reason was that I sometimes got too focused on proving that my idea was right, especially when I strongly disagreed with someone. My manager reminded me that even when I disagree, I still need to stay calm and professional because my attitude can affect the whole team. For example, I once had a pretty heated argument with someone from the QA team. She wanted to release some code changes behind a feature toggle so that we could quickly turn the feature on or off if something went wrong. But from my perspective, the change was really small and straightforward so I felt that a feature toggle was unnecessary I was worried that it would just create more operational overhead later on. At the time, I got frustrated and ended up saying something like, “Fine, I’ll do it, but not because I think you’re right. I’m only doing it to make you happy.” Eventually, my manager heard about the argument, and we had a one-on-one about it. Looking back, I think the biggest lesson for me was that just because I believe my idea is right, it doesn’t automatically mean the other person’s idea is wrong. People have different priorities and perspectives and I’ve been trying to get better at understanding where other people are coming from before reacting emotionally"
+  },
+  {
+    "id": "weekends-01",
+    "question": "spend weekends with friends or family",
+    "answer": "Personally, I always try to spend my weekends with my family, so I definitely think it’s better to spend your free time with the people you love. The main reason is that family relationships are really important to me. Your family is usually there for you through both good times and difficult times, so I think it’s worth making time for them. For example, on weekends, I usually spend time with my wife and daughter. We might go out for lunch, play some games together, or just stay at home and relax. It may sound simple, but I really enjoy those little moments together. Another reason is that spending time together helps us stay close. During the week, everyone is usually busy with work, school, and other responsibilities, so the weekend is a good chance to slow down and reconnect. That’s why I try to make the most of my weekends with my family whenever I can."
+  },
+  {
+    "id": "home-recharge-01",
+    "question": "Home is where you recharge",
+    "answer": "After long hours staying in the office, all I want is to go home and spend time with my family Even just a few minutes with my daughter after work really helps me relieve stress and feel re-energized Home is where I find my peace because I can disconnect from all the distractions and stress from work After taking a shower and having dinner with my family, I feel like life doesn’t treat me that badly after all You know, I’m a homebody, so home is undoubtedly the place where I recharge"
+  },
+  {
+    "id": "hobbies-01",
+    "question": "People need hobbies outside work",
+    "answer": "I think work is basically something you’re good at and do to make a living. But honestly, a lot of people don’t really enjoy what they do for a living, and I’m no exception. For me, I try not to let work define who I am I have quite a few interests outside of work that I genuinely enjoy, like photography, running, and traveling I feel like those things say a lot about who I am and the kind of person I want to become They also make my life feel more meaningful. At the same time, having hobbies helps me maintain a better work-life balance When you have something you enjoy outside of work, it’s easier to switch off and not think about work all the time. For example, I like running in the morning. It helps me relieve stress and puts me in a better mood so I usually feel more focused and productive during the day. I think life would get pretty boring if work was all you had."
+  },
+  {
+    "id": "enjoy-university-01",
+    "question": "What did you enjoy most when you were a student at university",
+    "answer": "What I enjoyed most about university was probably meeting new people and making new friends. I’m still in touch with some of the friends I made back then and you know, after nearly 20 years, those kinds of connections become really special Honestly, that’s something I don’t think you can easily find in the corporate world. I also really enjoyed working on assignments with my friends. I remember one assignment where we had to create a short video to raise awareness about pickpocketing on the streets of Ho Chi Minh City Even after all these years, I can still clearly remember us acting in front of the camera like a bunch of amateur actors. It was honestly a lot of fun. Back then, I was younger and had fewer responsibilities. I wish I could relive this moment once again"
+  },
+  {
+    "id": "flexiable-routine-01",
+    "question": "Would you rather have a stable routine or a flexible one?",
+    "answer": "I would say I prefer a flexible routine. I’m not really a fan of having a strict schedule For example, Working a fixed 9-to-5 job is not really my thing because I feel like I would be surviving rather than actually living. Another reason is that life can be unpredictable, and having a flexible routine makes it easier for me to adapt when things don't go as planned. Plus, as a father, my schedule changes quite a bit so having some flexibility helps me feel less stressed and maintain a healthy work-life balance. That being said, I can see why some people prefer having a fixed routine. It helps them stay organized, manage their time better, and focus on their tasks. But personally, I would still prefer to have a flexible schedule because it gives me more freedom to balance my work and family life."
+  },
+  {
+    "id": "proud-project-01",
+    "question": "Something that made you feel proud?",
+    "answer": "One project I’m really proud of is a small website I created to help my daughter learn English. I know there are already plenty of great apps and websites that help kids learn English, so technically, my project isn’t anything groundbreaking. But for me, it feels really personal because it’s designed specifically for one user — my daughter. The idea is pretty simple. I create short stories featuring animal characters, and each story teaches her a simple English sentence. For example, I might create a story about a little cat who wants to find some food. Each story has a few simple sentences, along with pictures Thanks to AI, I can create illustrations, which make the stories much more engaging for her. What makes it even more fun is that my daughter gets to be part of the creative process. She gives names to the characters and chooses which animals she wants to include in each story After a while, it starts to feel like she’s building her own little animal kingdom. It’s just a side project that I work on at the weekend, but honestly, I’ve been having a lot of fun with it. And the best part is seeing my daughter actually enjoy learning English through something I created for her."
+  },
+  {
+    "id": "risk-01",
+    "question": "Risks taking",
+    "answer": "Honestly, I think taking risks is kind of unavoidable if you want to move forward in your career. It pushes you out of your comfort zone and gives you a chance to learn and grow. You know, as they say, if you keep doing the same thing, you’ll keep getting the same results. Of course, you shouldn’t take risks blindly. You have got to prepare yourself for what could go wrong. For example, quitting your job without having enough savings to get you through a few months would be a really bad idea."
+  },
+  {
+    "id": "introduce-01",
+    "question": "Introduce a little bit about yourself",
+    "answer": "Hi, my full name is Luu Binh An, but everyone at work just calls me Andy. I’m 38, and I’m a father to a six-year-old daughter. I currently work as a front-end developer on the MessageMedia team I am originally from Óc Eo, a quiet little town in An Giang Province. It’s a pretty peaceful place, with small, cozy houses surrounded by mountains and rice fields. About 20 years ago, I moved to Ho Chi Minh City to study Computer Science at Hoa Sen University, and I have been working as a developer ever since I graduated. My daily routine is pretty simple. I usually wake up around 6 AM go for a 30-minute run, and then drop my daughter off at school before heading to the office. I try to wrap things up by 6 PM so I can pick her up. In the evening, I spend most of my time with my family. For me, family always comes first outside of work. Needless to say, they mean a lot to me. Another thing that’s become more important to me as I have gotten older is minimalism. I’ve realized that having more stuff doesn’t make life better or solve my problems. In fact, the fewer things I want, the fewer problems I seem to have."
+  },
+  {
+    "id": "tourism-01",
+    "question": "Good and bad sides of increased tourism",
+    "answer": "I think tourism is great for the economy. so many local people can earn more income It creates a lot of jobs, from hotel staff to street food vendors. Cities like Da Nang have grown really fast because of tourists. But on the downside, Popular places can become too crowded. and areas like Phu Quoc are starting to face pollution and rising costs of living Sometimes, even local culture becomes more for tourists instead of being authentic So overall, tourism brings big opportunities for Vietnam, but it also creates challenges"
+  },
+  {
+    "id": "family-01",
+    "question": "Family come first",
+    "answer": "I really believe that family should always come first. It goes without saying that they’re the most important people in our lives. and they’re always there for us when things get tough I think family is really the foundation of a happy and stable life For me, everything I do — all the effort I put in — comes down to one thing: giving my family a better life."
+  },
+  {
+    "id": "most-01",
+    "question": "Who you learn most from your career",
+    "answer": "I think the person who’s had the biggest impact on me is my current solution architect. One thing I’ve really learned from him is how he handles critical issues, especially when things get stressful. He stays calm, focuses on the problem, and helps the team move forward instead of putting pressure on people. For example, there was a time when a customer reported a critical issue in our system Obviously, we want to fix the problem as quickly as possible, but we also need to make sure the fix is reliable and doesn’t cause more problems. So, he gave the team enough time to analyze the root cause and make sure the solution was properly tested He didn’t blame anyone. Instead, he supported the team and helped us figure out what was really causing the problem. I was really impressed by the way he handled such an urgent situation. It showed me that being a good leader isn’t just about making quick decisions It’s also about staying calm, trusting your team, and helping them do their best work."
+  },
+  {
+    "id": "place-to-live-01",
+    "question": "Good place to live",
+    "answer": "There are a few things I think are important when choosing a place to live. First, I’d prefer somewhere that’s close to nature. I feel like the closer you are to nature, the happier and more relaxed you tend to feel For example, living in a crowded city like Ho Chi Minh City can be quite stressful because of the pollution, noise, and heavy traffic So having access to parks, green spaces, or even just a quieter environment can make a big difference to your quality of life. Another important factor is having good job opportunities, especially in a field you’re passionate about After all, we spend a big part of our lives working, so I think it’s important to have a job that you enjoy and that gives you opportunities to grow. Finally, I think access to good education and healthcare is really important This becomes especially important if you have children, because you want them to have good opportunities in the future. And as you get older, having reliable healthcare nearby becomes even more important. Overall, these would be my top priorities when choosing a place to live. Of course, it’s hard to find a place that has everything, so you usually have to make a few compromises and decide what matters most to you."
+  },
+  {
+    "id": "time-of-the-year-01",
+    "question": "Time of the year",
+    "answer": "For me, the best time of the year is definitely Tet. The main reason is that it’s when I get to go back to my hometown and spend some quality time with my parents. Since Tet is the longest holiday of the year, I finally have enough time to slow down, relax, and reflect on what I’ve achieved over the past year. There are also a few things I really look forward to doing during Tet. For example, I get to visit my relatives, catch up with my high-school friends, and go to the pagoda to pray for a healthy and peaceful new year. So for me, Tet isn’t just a holiday. It’s a chance to reconnect with my family and friends, take a break from work, and start the new year feeling refreshed."
+  },
+  {
+    "id": "working-in-the-office-01",
+    "question": "Working in the office is better for teamwork",
+    "answer": "I completely agree that working in the office is better for teamwork. One reason is that it’s much easier to communicate when you’re working face to face. You can read people’s reactions, emotions, and body language during a discussion which makes communication feel more natural and effective than just chatting online or sitting in virtual meetings Another point is that working in the office helps people build stronger relationships with their teammates. When you work remotely, conversations tend to be more focused on work. But when you’re in the office, you can talk about your weekend, chat about a football match, or even play a quick game together during a break These small interactions help people get to know each other better, which can lead to better teamwork and collaboration. That being said, working from home definitely has its advantages too. For example, it gives people more flexibility, helps them maintain a better work-life balance, and saves them from commuting or spending long hours in the office. As a result, they may feel less stressed and be more productive. Fortunately, our company has a hybrid working model, so we can get the best of both worlds."
+  },
+  {
+    "id": "working-from-home-01",
+    "question": "Working from home",
+    "answer": "I think there are quite a few benefits to it For example, it gives people more flexibility, helps them maintain a better work-life balance, and saves them from commuting or spending long hours in the office. In fact, working from home saves me around two hours of commuting every day As a result, I feel less stressed and am more productive. That being said, I still think working in the office is better for teamwork One reason is that it’s much easier to communicate when you’re working face to face. You can read people’s reactions, emotions, and body language during a discussion which makes communication feel more natural and effective than just chatting online or sitting in virtual meetings Fortunately, our company has a hybrid working model, so we can get the best of both worlds."
+  },
+  {
+    "id": "allow-wfh-01",
+    "question": "Always allow remote work?",
+    "answer": "I definitely think companies should allow remote work, especially in the IT industry Of course, I understand that there are certain jobs that require employees to work on-site. However, when it comes to software developers, I don’t see why we need to be in the office every day if we can complete our work effectively from home I think remote work offers several benefits. First of all, it can significantly improve work-life balance. Employees can avoid the stress of commuting or spending long hours in the office. As a result, we may feel happier, more motivated, and become more productive In fact, according to several articles I’ve read, studies have shown that employee productivity did not decrease after remote work was introduced. It actually increased Overall, I’m a strong supporter of the work-from-home model, as long as employees can maintain their performance and deliver good results"
+  },
+  {
+    "id": "skill-or-relationship-01",
+    "question": "Skill or relationship",
+    "answer": "Personally, I think to grow in your career, you need both. They are equally important to help you grow. Believe it or not, in Vietnamese culture, relationships really matter, and we have to accept it. I also think it totally makes sense. You don’t want to do business with a person you don’t trust. And you gain trust by building a strong relationship with the people you work with. That being said, it doesn’t mean all you need is relationships. Skills also matter. The company pays for your results, excellent results. Without having the skills required to do your job, how could someone give you more responsibility? In a nutshell, the best things come to those who have strong skills and good relationships."
+  },
+  {
+    "id": "constrain-project-01",
+    "question": "Deliver work with a difficult constraint",
+    "answer": "Last year, I was assigned to migrate 10 websites to CloudFront The stakeholders strongly emphasized that even 10 minutes of downtime would be unacceptable. Just to give you some context, those websites had around 7 million active users a month so you can imagine how much damage even a short period of downtime could cause to the business. So, to make sure everything went smoothly, I had to put together a very detailed rollout plan. I documented everything carefully and made sure everyone was on the same page before we started the migration. First, I created a proof of concept in a non-production environment to validate our approach. Then, we did a dry run with the QA team to identify any potential issues as early as possible. But the most important thing we aligned on was the backup plan Basically, we asked ourselves: if something went wrong, how could we roll back quickly and minimize the impact? Finally, we rolled everything out gradually using a phased release strategy, which really helped us build confidence step by step throughout the migration. As a result, we completed the migration without any downtime during the deployment window. Honestly, I was so relieved afterward. Luckily, I didn’t get fired after that project!"
+  }
+]

@@ -20,8 +20,10 @@ import { AiProblem } from './ai-problem';
 import { PromoteInternalStaff } from './promote-internal-staff';
 import { AllowRemoteWork } from './allow-wfh';
 import { SkillOrRelationship } from './skill-or-relationship';
+import { WorkLifeBalance } from './work-life-balance';
 
 export const SPEAKING_LEVELS: Level[] = [
+  WorkLifeBalance,
   PromoteInternalStaff,
   AiProblem,
   DifficultFeedback,
