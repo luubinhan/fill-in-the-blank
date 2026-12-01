@@ -27,7 +27,7 @@ export const FlexibleRoutine = {
         },
         {
             english: "Another reason is that life can be unpredictable, and having a flexible routine makes it easier for me to adapt when things don't go as planned.",
-            translation: "don't go as planned",
+            translation: "planned",
             vietnamese: "diễn ra như kế hoạch"
         },
         {
