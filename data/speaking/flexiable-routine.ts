@@ -16,7 +16,7 @@ export const FlexibleRoutine = {
             vietnamese: "không thực sự thích"
         },
         {
-            english: "For example, Working a fixed 9-to-5 job is not really my thing",
+            english: "Working a fixed 9-to-5 job is not really my thing",
             translation: "my thing",
             vietnamese: "không thực sự phù hợp với tôi"
         },
