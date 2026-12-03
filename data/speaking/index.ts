@@ -21,8 +21,10 @@ import { PromoteInternalStaff } from './promote-internal-staff';
 import { AllowRemoteWork } from './allow-wfh';
 import { SkillOrRelationship } from './skill-or-relationship';
 import { WorkLifeBalance } from './work-life-balance';
+import { OverwhelmedAtWork } from './overwhelmed-at-work';
 
 export const SPEAKING_LEVELS: Level[] = [
+  OverwhelmedAtWork,
   WorkLifeBalance,
   PromoteInternalStaff,
   AiProblem,
