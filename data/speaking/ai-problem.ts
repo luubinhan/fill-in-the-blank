@@ -6,64 +6,64 @@ export const AiProblem = {
     mode: 'flashcards',
     sentences: [
       {
-        english: "I’ve been using AI for quite a while now, and I can definitely see how much it can improve productivity.",
-        translation: "quite a while",
-        vietnamese: "một thời gian khá dài rồi",
+        english: "I have been using AI for quite a while now, and I can definitely see how much it can boost productivity.",
+        translation: "have been using",
+        vietnamese: "đã sử dụng"
       },
       {
-        english: "But at the same time, I think there’s a downside if we rely on it too much. ",
+        english: "Things that used to take me forever, I can now get done in a few minutes.",
+        translation: "take me forever",
+        vietnamese: "tốn rất nhiều thời gian"
+      },
+      {
+        english: "But at the same time, I think there's a downside if we rely on it too much.",
         translation: "downside",
-        vietnamese: "mặt trái",
+        vietnamese: "mặt trái"
       },
       {
-        english: "Personally, I mainly use AI to take care of tedious tasks that would normally take me hours to do myself, like writing unit tests or creating test cases for different edge cases.",
-        translation: "take care of tedious",
-        vietnamese: "giải quyết các nhiệm vụ tẻ nhạt",
+        english: "I have seen a lot of presentations made by AI. They look really cool and professional.",
+        translation: "have seen",
+        vietnamese: "đã thấy"
       },
       {
-        english: "The reason is that AI is really good at handling repetitive work like that",
-        translation: "handling repetitive work",
-        vietnamese: "xử lý công việc lặp đi lặp lại",
+        english: "But don't let that fool you. Looking great doesn't mean it's correct or better.",
+        translation: "fool you",
+        vietnamese: "đánh lừa bạn"
       },
       {
-        english: "So instead of spending hours doing it manually, I can get it done much faster and focus on more important thing",
-        translation: "focus on",
-        vietnamese: "tập trung vào",
+        english: "Everyone in tech remembers Steve Jobs' presentations, and it's not because his slides had tons of cool animations or looked amazing.",
+        translation: "tons of",
+        vietnamese: "rất nhiều"
       },
       {
-        english: "For example, if I’m working on a feature and need to write a lot of test cases, I can ask AI to generate an initial set of tests",
-        translation: "generate an initial set of",
-        vietnamese: "tạo một bộ kiểm thử ban đầu",
+        english: "We remember them because he was such a great presenter.",
+        translation: "presenter",
+        vietnamese: "người thuyết trình"
       },
       {
-        english: "Then I review them and make sure they actually make sense.",
-        translation: "review them",
-        vietnamese: "xem lại chúng",
+        english: "Speaking of skills, in the AI era, we're losing a lot of important human skills.",
+        translation: "Speaking of",
+        vietnamese: "nói về"
       },
       {
-        english: "That said, I’ve also seen teams rely too heavily on AI for almost everything",
-        translation: "heavily on",
-        vietnamese: "dựa quá nhiều vào AI",
+        english: "One of them is patience. Everyone wants everything right away.",
+        translation: "right away",
+        vietnamese: "ngay lập tức"
       },
       {
-        english: "Sometimes, they get to a point where nobody on the team really understands why the system behaves the way it does anymore.",
-        translation: "the way it does",
-        vietnamese: "lại hoạt động như vậy nữa",
+        english: "\"Give me the result now.\" More output, more efficiency. That's all we ask for every day.",
+        translation: "efficiency",
+        vietnamese: "hiệu quả"
       },
       {
-        english: "And when something breaks, debugging can take days because the team doesn’t fully understand the logic behind the implementation.",
-        translation: "behind the implementation",
-        vietnamese: "đằng sau việc triển khai",
+        english: "Trust me, good things take time.",
+        translation: "take time",
+        vietnamese: "cần thời gian"
       },
       {
-        english: "So overall, I think AI is an incredibly powerful tool, and we should absolutely use it.",
-        translation: "incredibly powerful",
-        vietnamese: "công cụ vô cùng mạnh mẽ",
-      },
-      {
-        english: "But we also need to use it responsibly and make sure we still understand the systems we’re building.",
-        translation: "responsibly",
-        vietnamese: "sử dụng nó một cách có trách nhiệm",
+        english: "Patience is one of the most important skills everyone should have.",
+        translation: "Patience",
+        vietnamese: "sự kiên nhẫn"
       },
     ]
 } satisfies Level;
