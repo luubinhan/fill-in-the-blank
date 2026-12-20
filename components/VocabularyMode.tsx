@@ -25,15 +25,37 @@ interface QuestionState {
   isSubmitted: boolean;
 }
 
+let currentUtterance: SpeechSynthesisUtterance | null = null;
+
 function speakAnswer(word: string): SpeechSynthesis | undefined {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+  const hasWindow = typeof window !== 'undefined';
+  const hasSpeechSynthesis = hasWindow && 'speechSynthesis' in window;
+  const hasUtterance = typeof SpeechSynthesisUtterance !== 'undefined';
+  if (!hasSpeechSynthesis || !hasUtterance) {
+    console.log('[VocabularyMode] Speech synthesis unavailable', { hasWindow, hasSpeechSynthesis, hasUtterance });
     return;
   }
 
   const speech = window.speechSynthesis;
-  speech.cancel();
+  console.log('[VocabularyMode] Speaking answer', {
+    word,
+    speaking: speech.speaking,
+    pending: speech.pending,
+    voices: speech.getVoices().map(({ name, lang }) => ({ name, lang })),
+  });
+  // Chrome silently drops speak() right after cancel() on an idle queue.
+  if (speech.speaking || speech.pending) speech.cancel();
+  speech.resume();
   const utterance = new SpeechSynthesisUtterance(word);
   utterance.lang = 'en-US';
+  const voices = speech.getVoices();
+  const voice = voices.find(v => v.lang === 'en-US') ?? voices.find(v => v.lang.startsWith('en'));
+  if (voice) utterance.voice = voice;
+  // Keep a reference so Chrome doesn't garbage-collect the utterance before it plays.
+  currentUtterance = utterance;
+  utterance.onstart = () => console.log('[VocabularyMode] Speech started', { word, voice: utterance.voice?.name });
+  utterance.onend = () => console.log('[VocabularyMode] Speech ended', word);
+  utterance.onerror = (event) => console.log('[VocabularyMode] Speech error', { word, error: event.error });
   speech.speak(utterance);
   return speech;
 }
@@ -65,18 +87,14 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({ data, levelName, onExit, 
   };
 
   useEffect(() => {
-    let speech: SpeechSynthesis | undefined;
-
     if (currentIndex < data.length) {
-      const question = prepareQuestion(data[currentIndex]);
-      setGameState(question);
+      setGameState(prepareQuestion(data[currentIndex]));
       setTimeout(() => inputRef.current?.focus(), 100);
-      speech = speakAnswer(question.hiddenWord);
     } else {
       setIsFinished(true);
     }
 
-    return () => speech?.cancel();
+    return () => window.speechSynthesis?.cancel();
   }, [currentIndex, data]);
 
   const handleSubmit = (e?: React.FormEvent) => {

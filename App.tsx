@@ -83,6 +83,14 @@ function App() {
   const [gameKey, setGameKey] = useState(0);
   const [sourceView, setSourceView] = useState<'levels' | 'speaking'>(initialState.sourceView);
   const [levelSelectionCounters, setLevelSelectionCounters] = useState<LevelSelectionCounters>({});
+  const gameData = useMemo(
+    () => selectedLevel
+      ? sourceView === 'speaking'
+        ? selectedLevel.sentences
+        : prepareGameData(selectedLevel.sentences)
+      : [],
+    [selectedLevel, sourceView, gameKey]
+  );
 
   useEffect(() => {
     let isCancelled = false;
@@ -250,9 +258,6 @@ function App() {
   const renderGame = () => {
     if (!selectedLevel) return null;
 
-    const gameData = sourceView === 'speaking'
-      ? selectedLevel.sentences
-      : prepareGameData(selectedLevel.sentences);
     const modeSelectionProps = sourceView === 'speaking'
       ? { onSelectMode: (mode: GameMode) => handleLevelAndModeSelect(selectedLevel, mode, 'speaking') }
       : {};
