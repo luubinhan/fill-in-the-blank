@@ -141,6 +141,11 @@ export const AiVocabulary = {
       example: "Everyone has their own quirks that make them unique.",
     },
     {
+      english: "deterministic",
+      translation: "tính xác định",
+      example: "The system follows a deterministic process.",
+    },
+    {
       english: "rationale",
       translation: "lý do cơ bản",
       example: "The rationale behind the decision was explained clearly.",
