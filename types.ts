@@ -2,6 +2,7 @@ export interface Sentence {
   english: string;
   translation: string;
   vietnamese?: string;
+  example?: string;
 }
 
 export type GameMode = 'flashcards' | 'fill-blank' | 'speaking';

@@ -27,6 +27,12 @@ interface QuestionState {
   isSubmitted: boolean;
 }
 
+const maskAnswerInExample = (example: string, answer: string): string => {
+  if (!answer) return example;
+  const escapedAnswer = answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return example.replace(new RegExp(`\\b${escapedAnswer}\\b`, "gi"), "___");
+};
+
 const FillBlankMode: React.FC<FillBlankModeProps> = ({
   data,
   levelName,
@@ -170,6 +176,14 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
             <Volume2 size={32} />
           </button>
         </div>
+        {data[currentIndex]?.example && (
+          <div className="text-center text-3xl text-zinc-300 mb-6">
+            {maskAnswerInExample(
+              data[currentIndex].example,
+              gameState.hiddenWord,
+            )}
+          </div>
+        )}
         <div className="flex flex-col justify-between items-center">
           <div className=" text-3xl sm:text-8xl font-bold text-white leading-relaxed flex flex-wrap gap-x-12 gap-y-4 justify-center items-center text-center">
             {gameState.parts.map((word, idx) => {
