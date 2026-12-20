@@ -43,8 +43,7 @@ function speakAnswer(word: string): SpeechSynthesis | undefined {
     pending: speech.pending,
     voices: speech.getVoices().map(({ name, lang }) => ({ name, lang })),
   });
-  // Chrome silently drops speak() right after cancel() on an idle queue.
-  if (speech.speaking || speech.pending) speech.cancel();
+
   speech.resume();
   const utterance = new SpeechSynthesisUtterance(word);
   utterance.lang = 'en-US';
