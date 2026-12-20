@@ -4,6 +4,7 @@ interface KeyboardNavigationOptions {
   onNext?: () => void;
   onPrev?: () => void;
   onFlip?: () => void;
+  onSpeak?: () => void;
   onNextGame?: () => void;
   disabled?: boolean;
   enableNext?: boolean;
@@ -18,6 +19,7 @@ export const useKeyboardNavigation = ({
   onNext,
   onPrev,
   onFlip,
+  onSpeak,
   onNextGame,
   disabled = false,
   enableNext = true,
@@ -28,8 +30,9 @@ export const useKeyboardNavigation = ({
     if (disabled) return;
 
     const handleKeyDown = (e: KeyboardEvent) => {
-      
-      if (e.key === 'ArrowLeft' && enablePrev && onPrev) {
+      if (e.key.toLowerCase() === 's' && onSpeak && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        onSpeak();
+      } else if (e.key === 'ArrowLeft' && enablePrev && onPrev) {
         onPrev();
       } else if (e.key === 'Enter' && isFinished && onNextGame) {
         onNextGame();
@@ -43,5 +46,5 @@ export const useKeyboardNavigation = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onNext, onPrev, onFlip, disabled, enableNext, enablePrev, isFinished, onNextGame]);
+  }, [onNext, onPrev, onFlip, onSpeak, disabled, enableNext, enablePrev, isFinished, onNextGame]);
 };

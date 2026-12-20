@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Sentence } from '../types';
-import { RotateCw, ChevronLeft, ChevronRight, CheckCircle } from 'lucide-react';
+import { RotateCw, ChevronLeft, ChevronRight, CheckCircle, Volume2 } from 'lucide-react';
+import { speakAnswer, stopSpeech } from '../utils/speech';
 import GameHeader from './shared/GameHeader';
 import CompletionScreen from './shared/CompletionScreen';
 import { useKeyboardNavigation } from '../hooks/useKeyboardNavigation';
@@ -30,6 +31,18 @@ const FlashcardMode: React.FC<FlashcardModeProps> = ({ data, levelName, onExit, 
   }, [data]);
 
   const activeCard = data[currentIndex];
+
+  useEffect(() => () => stopSpeech(), [currentIndex]);
+
+  const speakActiveCard = useCallback(() => {
+    if (activeCard?.english) speakAnswer(activeCard.english);
+  }, [activeCard]);
+
+  const handleSpeak = (e: React.MouseEvent) => {
+    // Prevent the click from flipping the card
+    e.stopPropagation();
+    speakActiveCard();
+  };
 
   const handleNext = useCallback(() => {
     setDirection('forward');
@@ -68,6 +81,7 @@ const FlashcardMode: React.FC<FlashcardModeProps> = ({ data, levelName, onExit, 
     onNext: handleNext,
     onPrev: handlePrev,
     onFlip: handleFlip,
+    onSpeak: speakActiveCard,
     disabled: completed,
     enablePrev: currentIndex > 0,
     isFinished: completed,
@@ -133,7 +147,16 @@ const FlashcardMode: React.FC<FlashcardModeProps> = ({ data, levelName, onExit, 
                   flipHook={flipHook}
                   front={{
                     html: (
-                      <div className="bg-indigo-600 shadow-2xl shadow-indigo-900/50 flex flex-col items-center justify-center p-8 text-center w-full h-full rounded-2xl">
+                      <div className="relative bg-indigo-600 shadow-2xl shadow-indigo-900/50 flex flex-col items-center justify-center p-8 text-center w-full h-full rounded-2xl">
+                        <button
+                          type="button"
+                          onClick={handleSpeak}
+                          aria-label="Play pronunciation"
+                          title="Play pronunciation (S)"
+                          className="absolute top-4 right-4 p-2 rounded-xl text-white bg-indigo-500/60 hover:bg-indigo-400 transition-colors"
+                        >
+                          <Volume2 size={22} />
+                        </button>
                         <h3 className="text-3xl font-bold text-white leading-tight select-none">
                           {activeCard?.english}
                         </h3>
