@@ -124,6 +124,21 @@ export const AiVocabulary = {
       english: "ambiguity",
       translation: "sự mơ hồ",
       example: "The ambiguity of the instructions caused confusion."
+    },
+    {
+      english: "lease",
+      translation: "hợp đồng cho thuê",
+      example: "They signed a lease for the apartment.",
+    },
+    {
+      english: "fatigue",
+      translation: "sự mệt mỏi",
+      example: "The long hours of work led to fatigue.",
+    },
+    {
+      english: "rationale",
+      translation: "lý do cơ bản",
+      example: "The rationale behind the decision was explained clearly.",
     }
   ],
 } satisfies Level;
