@@ -224,7 +224,7 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
             <Volume2 size={32} />
           </button>
         </div>
-        <div className="bg-gray-600/20 border border-gray-900 rounded-[2rem] flex flex-col justify-between items-center">
+        <div className="flex flex-col justify-between items-center">
           <div className=" text-3xl sm:text-8xl font-bold text-white leading-relaxed flex flex-wrap gap-x-12 gap-y-4 justify-center items-center text-center">
             {gameState.parts.map((word, idx) => {
               if (idx === gameState.hiddenWordIndex) {
@@ -298,7 +298,7 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
       </div>
 
       {/* Action Button */}
-      <div className="mt-auto">
+      <div className="mt-auto p-12">
         {!gameState.isSubmitted ? (
           <button
             onClick={() => handleSubmit()}
