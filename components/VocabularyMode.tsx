@@ -7,6 +7,7 @@ import LoadingLottie from "./shared/LoadingLottie";
 import { useKeyboardNavigation } from "../hooks/useKeyboardNavigation";
 import { getSelectableWords, stripPunctuation } from "../utils/dataUtils";
 import { speakAnswer, stopSpeech } from "../utils/speech";
+import errorSound from "../sound/error.mp3";
 
 interface FillBlankModeProps {
   data: Sentence[];
@@ -40,6 +41,7 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
   const [incorrectItems, setIncorrectItems] = useState<IncorrectItem[]>([]);
   const [isFinished, setIsFinished] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+  const correctAudioRef = useRef<HTMLAudioElement | null>(null);
 
   const prepareQuestion = (sentence: Sentence): QuestionState => {
     const words = sentence.english.split(" ");
@@ -84,6 +86,11 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
     );
     if (isCorrect) {
       setScore((s) => s + 1);
+      if (!correctAudioRef.current) {
+        correctAudioRef.current = new Audio(errorSound);
+      }
+      correctAudioRef.current.currentTime = 0;
+      correctAudioRef.current.play().catch(() => {});
     } else {
       setIncorrectItems((prev) => [
         ...prev,
