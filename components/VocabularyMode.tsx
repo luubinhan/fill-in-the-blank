@@ -52,12 +52,24 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({ data, levelName, onExit, 
   };
 
   useEffect(() => {
+    let speech: SpeechSynthesis | undefined;
+
     if (currentIndex < data.length) {
-      setGameState(prepareQuestion(data[currentIndex]));
+      const question = prepareQuestion(data[currentIndex]);
+      setGameState(question);
       setTimeout(() => inputRef.current?.focus(), 100);
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined') {
+        speech = window.speechSynthesis;
+        speech.cancel();
+        const utterance = new SpeechSynthesisUtterance(question.hiddenWord);
+        utterance.lang = 'en-US';
+        speech.speak(utterance);
+      }
     } else {
       setIsFinished(true);
     }
+
+    return () => speech?.cancel();
   }, [currentIndex, data]);
 
   const handleSubmit = (e?: React.FormEvent) => {
