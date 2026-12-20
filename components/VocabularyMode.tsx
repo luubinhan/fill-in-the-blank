@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { GameMode, Sentence } from '../types';
-import { Check, X, ArrowRight } from 'lucide-react';
+import { Check, X, ArrowRight, Volume2 } from 'lucide-react';
 import GameHeader from './shared/GameHeader';
 import CompletionScreen, { IncorrectItem } from './shared/CompletionScreen';
 import LoadingLottie from './shared/LoadingLottie';
@@ -23,6 +23,19 @@ interface QuestionState {
   userAnswer: string;
   isCorrect: boolean | null;
   isSubmitted: boolean;
+}
+
+function speakAnswer(word: string): SpeechSynthesis | undefined {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+    return;
+  }
+
+  const speech = window.speechSynthesis;
+  speech.cancel();
+  const utterance = new SpeechSynthesisUtterance(word);
+  utterance.lang = 'en-US';
+  speech.speak(utterance);
+  return speech;
 }
 
 const FillBlankMode: React.FC<FillBlankModeProps> = ({ data, levelName, onExit, onNextGame, onAnotherLevel, onSelectMode }) => {
@@ -58,13 +71,7 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({ data, levelName, onExit, 
       const question = prepareQuestion(data[currentIndex]);
       setGameState(question);
       setTimeout(() => inputRef.current?.focus(), 100);
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined') {
-        speech = window.speechSynthesis;
-        speech.cancel();
-        const utterance = new SpeechSynthesisUtterance(question.hiddenWord);
-        utterance.lang = 'en-US';
-        speech.speak(utterance);
-      }
+      speech = speakAnswer(question.hiddenWord);
     } else {
       setIsFinished(true);
     }
@@ -142,7 +149,18 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({ data, levelName, onExit, 
 
         {/* Question Card */}
         <div className="bg-lime-600 border border-lime-500 rounded-[2rem] p-8 mb-6 flex-1 flex flex-col justify-between items-center">
-          <div className="text-lime-100 px-2 py-1 text-center border border-lime-100 rounded-lg text-sm">{data[currentIndex]?.translation || ''}</div>
+          <div className="flex items-center gap-2">
+            <div className="text-lime-100 px-2 py-1 text-center border border-lime-100 rounded-lg text-sm">{data[currentIndex]?.translation || ''}</div>
+            <button
+              type="button"
+              onClick={() => speakAnswer(gameState.hiddenWord)}
+              aria-label="Listen to answer"
+              className="flex items-center gap-1 rounded-lg border border-lime-100 px-2 py-1 text-sm text-lime-100 hover:bg-lime-500"
+            >
+              <Volume2 size={16} />
+              <span>Listen</span>
+            </button>
+          </div>
             <div className="text-2xl sm:text-3xl font-bold text-white leading-relaxed flex flex-wrap gap-x-2 gap-y-4 justify-center items-center text-center">
             {gameState.parts.map((word, idx) => {
                 if (idx === gameState.hiddenWordIndex) {
