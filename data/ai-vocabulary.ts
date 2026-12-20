@@ -96,6 +96,10 @@ export const AiVocabulary = {
     {
       english: "interpretation",
       translation: "sự giải thích",
+    },
+    {
+      english: "ambiguity",
+      translation: "sự mơ hồ",
     }
   ],
 } satisfies Level;
