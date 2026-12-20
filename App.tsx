@@ -233,7 +233,7 @@ function App() {
               <div className="grid grid-cols-2 gap-3">
                 <button
                   onClick={() => handleLevelAndModeSelect(level, 'flashcards')}
-                  className="bg-indigo-500/10 border border-indigo-500/20 hover:bg-indigo-500/20 p-4 rounded-xl transition-all flex flex-col items-center gap-2"
+                  className="bg-indigo-500/10 cursor-pointer border border-indigo-500/20 hover:bg-indigo-500/20 p-4 rounded-xl transition-all flex flex-col items-center gap-2"
                 >
                   <Layers size={20} className="text-indigo-400" />
                   <span className="text-xs font-bold text-indigo-400">Flashcards</span>
@@ -241,7 +241,7 @@ function App() {
                 
                 <button
                   onClick={() => handleLevelAndModeSelect(level, 'fill-blank')}
-                  className="bg-emerald-500/10 border border-emerald-500/20 hover:bg-emerald-500/20 p-4 rounded-xl transition-all flex flex-col items-center gap-2"
+                  className="bg-emerald-500/10 cursor-pointer border border-emerald-500/20 hover:bg-emerald-500/20 p-4 rounded-xl transition-all flex flex-col items-center gap-2"
                 >
                   <PenTool size={20} className="text-emerald-400" />
                   <span className="text-xs font-bold text-emerald-400">Quiz</span>

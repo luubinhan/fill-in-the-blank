@@ -158,7 +158,7 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
             type="button"
             onClick={() => speakAnswer(gameState.hiddenWord)}
             aria-label="Listen to answer"
-            className="flex items-center gap-1 rounded-lg border border-lime-100 px-2 py-1 text-2xl text-lime-100 hover:bg-lime-500"
+            className="cursor-pointer flex items-center gap-1 rounded-lg border border-lime-100 px-2 py-1 text-2xl text-lime-100 hover:bg-lime-500"
           >
             <Volume2 size={32} />
           </button>
