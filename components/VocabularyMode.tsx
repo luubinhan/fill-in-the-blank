@@ -149,20 +149,8 @@ const FillBlankMode: React.FC<FillBlankModeProps> = ({
     <div className="flex-1 flex flex-col bg-black min-h-dvh">
       <GameHeader onExit={onExit} levelName={levelName} modeName="" />
 
-      <div className="max-w-md mx-auto w-full px-6 pb-6 flex-1 flex flex-col">
-        {/* Progress */}
-        <div className="flex items-center justify-between mb-8">
-          <span className="font-bold text-zinc-500 text-xs tracking-widest uppercase">
-            Question {currentIndex + 1}/{data.length}
-          </span>
-          <div className="bg-zinc-900 border border-zinc-800 text-zinc-300 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-            Score: {score}
-          </div>
-        </div>
-      </div>
-
       {/* Question Card */}
-      <div className="p-8 mb-6 flex-1">
+      <div className="p-8 mb-6 flex-1 flex flex-col justify-center">
         <div className="flex items-center gap-2 justify-center mb-6">
           <div className="text-lime-100 px-2 py-1 text-center border border-lime-100 rounded-lg text-2xl">
             {data[currentIndex]?.translation || ""}
