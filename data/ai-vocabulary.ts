@@ -136,6 +136,11 @@ export const AiVocabulary = {
       example: "The long hours of work led to fatigue.",
     },
     {
+      english: "quirk",
+      translation: "tật xấu, thói quen kỳ quặc",
+      example: "Everyone has their own quirks that make them unique.",
+    },
+    {
       english: "rationale",
       translation: "lý do cơ bản",
       example: "The rationale behind the decision was explained clearly.",
