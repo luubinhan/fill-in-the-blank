@@ -17,6 +17,7 @@ import { Tired } from './tired';
 import { SpeakingFramework } from './speaking-framework';
 import { DavinciResolve } from './davinci-resolve';
 import { Idioms } from './idioms';
+import { AiVocabulary } from './ai-vocabulary';
 
 export const LEVELS: Level[] = [
   SpeakingFramework,
@@ -37,4 +38,5 @@ export const LEVELS: Level[] = [
   Get,
   DavinciResolve,
   Idioms,
+  AiVocabulary,
 ];

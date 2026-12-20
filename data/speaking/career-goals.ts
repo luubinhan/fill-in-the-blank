@@ -31,7 +31,7 @@ export const CareerGoals = {
         vietnamese: "kỹ năng mềm"
       },
       {
-        english: "One of my biggest challenges is speaking in front of a large audience, so that's probably the first thing I'd like to work on.",
+        english: "One of my biggest challenges is public speaking, so that's probably the first thing I'd like to work on.",
         translation: "in front of",
         vietnamese: "trước"
       },
